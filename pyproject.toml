@@ -71,6 +71,7 @@ stats-ref = [
     "statsmodels>=0.14",
 ]
 all = [
+    "hypothesis>=6.100,<7",
     "pytest>=7.4.0,<9.0.0",
     "pytest-cov>=4.1.0,<8.0.0",
     "ruff>=0.4.0,<1.0.0",
